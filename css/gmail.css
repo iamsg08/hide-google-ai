@@ -1,0 +1,13 @@
+/* Gmail */
+html:not(.hg-off-panel) .appsElementsSidekickRoot,
+html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
+
+html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
+html:not(.hg-off-askbutton) div[jscontroller="EdTKdf"]:has(button[aria-label="Ask Gemini"]),
+html:not(.hg-off-askbutton) div:has(> div[jscontroller="EdTKdf"] button[aria-label="Ask Gemini"]),
+
+html:not(.hg-off-compose) [command="sdt"],
+html:not(.hg-off-compose) div[role="button"][aria-label^="Help me write" i],
+html:not(.hg-off-compose) div[role="button"][data-tooltip^="Help me write" i] {
+  display: none !important;
+}

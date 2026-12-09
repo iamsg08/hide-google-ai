@@ -1,0 +1,14 @@
+/* Google Search */
+html:not(.hg-off-overview) [jsname="ZLxsqf"],
+html:not(.hg-off-overview) .MjjYud:has(> [jsname="ZLxsqf"]),
+
+html:not(.hg-off-panel) .appsElementsSidekickRoot,
+html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
+html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
+
+html:not(.hg-off-aimode) button[jsname="B6rgad"][jscontroller="jNZDL"],
+html:not(.hg-off-aimode) [role="button"][aria-label="AI Mode" i],
+html:not(.hg-off-aimode) button[aria-label="AI Mode" i],
+html:not(.hg-off-aimode) a[aria-label="AI Mode" i] {
+  display: none !important;
+}

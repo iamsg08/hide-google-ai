@@ -1,0 +1,36 @@
+/* Docs, Sheets, Slides. Each rule is active unless html has hg-off-<feature>. */
+
+/* Gemini side panel */
+html:not(.hg-off-panel) .appsElementsSidekickRoot,
+html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
+
+/* "Ask Gemini" button, top right */
+html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
+
+/* Docs bottom bar */
+html:not(.hg-off-bottombar) .kixWizBarkickWrapper,
+html:not(.hg-off-bottombar) .kixWizBarkickContainer,
+html:not(.hg-off-bottombar) .magicBarViewContainer,
+
+/* "Refine" in the selection popup, plus its divider */
+html:not(.hg-off-refine) .inlineFabBubbleContainerRefineButtonContainer,
+html:not(.hg-off-refine) .inlineFabBubbleContainerShortcutBadgeDivider,
+html:not(.hg-off-refine) .inlineFabBubbleContainer [class*="ShortcutBadge"],
+
+/* "Listen to this tab" toolbar button */
+html:not(.hg-off-listen) #textToSpeechToolbarButton,
+
+/* Any menu item with an AI "spark" icon (no flicker, catches new items) */
+html:not(.hg-off-menus) .goog-menuitem:has([class*="-spark-"]),
+
+/* "Create a slide" toolbar button (label-based) */
+html:not(.hg-off-menus) [role="button"][aria-label^="Create a slide" i],
+html:not(.hg-off-menus) [role="button"][data-tooltip^="Create a slide" i],
+
+/* Slides side rail: "Generate an image" / "Turn into video" (label-based) */
+html:not(.hg-off-sidetools) [aria-label^="Generate an image" i],
+html:not(.hg-off-sidetools) [data-tooltip^="Generate an image" i],
+html:not(.hg-off-sidetools) [aria-label^="Turn into video" i],
+html:not(.hg-off-sidetools) [data-tooltip^="Turn into video" i] {
+  display: none !important;
+}

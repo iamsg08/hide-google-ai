@@ -1,0 +1,17 @@
+/* Google Drive */
+html:not(.hg-off-drivechip) #askGemini,
+html:not(.hg-off-drivechip) [role="main"] button[aria-label="Ask Gemini"],
+html:not(.hg-off-drivechip) [role="main"] [role="button"][aria-label="Ask Gemini"],
+html:not(.hg-off-drivechip) [role="main"] [data-tooltip="Ask Gemini"],
+
+html:not(.hg-off-askbutton) div[jscontroller="EdTKdf"]:has(button[aria-label="Ask Gemini"]),
+html:not(.hg-off-askbutton) div:has(> div[jscontroller="EdTKdf"] button[aria-label="Ask Gemini"]),
+html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
+
+html:not(.hg-off-panel) .appsElementsSidekickRoot,
+html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
+
+html:not(.hg-off-drivemenu) [role="menuitem"][aria-label*="Gemini" i],
+html:not(.hg-off-drivemenu) [role="menuitem"][data-tooltip*="Gemini" i] {
+  display: none !important;
+}
