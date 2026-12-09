@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Hide Gemini in Google Workspace",
+  "name": "Hide Google AI",
   "version": "1.4.0",
   "description": "Hides Gemini and AI UI elements in Google Docs, Sheets, Slides, Drive, Gmail and Search, with per-feature toggles.",
   "permissions": [
