@@ -7,7 +7,7 @@
 [![Gmail, Drive, and Sheets toolbars before and after hiding Gemini and Upgrade. Settings and the Google apps menu remain visible.](docs/screenshots/workspace-preview.png)](docs/screenshots/workspace-preview.png)
 
 - **Gemini toolbar button** hides **Ask Gemini** and **Try Gemini** in Gmail, Drive, Docs, Sheets, and Slides.
-- **Upgrade button** hides the top-right Upgrade button in Gmail, Drive, and Sheets.
+- **Upgrade button** hides the top-right Upgrade button in Gmail, Drive, Sheets, and Calendar.
 
 ## Google Search
 
@@ -34,6 +34,7 @@
 - **Google Slides** — Gemini side panel, Ask Gemini, AI menu items, Create a slide, and the image and video generation buttons.
 - **Google Drive** — Gemini side panel, Ask Gemini button and chip, Upgrade, and Gemini entries in the file context menu.
 - **Gmail** — Gemini side panel, Ask Gemini or Try Gemini, Upgrade, and Help me write in the compose toolbar.
+- **Google Calendar** — Upgrade in the calendar toolbar.
 
 ## Live app screenshots
 

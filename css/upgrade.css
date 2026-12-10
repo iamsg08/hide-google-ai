@@ -1,8 +1,9 @@
-/* Hide the header promotion and its spacing using Google's campaign marker. */
-html:not(.hg-off-upgrade)
-  :is(#gb, #docs-titlebar-container.docs-branding-spreadsheets #workspace-onegoogle-pep-container)
-  [data-rp-onramp-container]:has(
-    [data-promo-type][data-action-behavior*="utm_campaign=upgrade_ogb"] button[role="link"]
-  ) {
+/* Gmail and Drive wrap the campaign in an onramp container. */
+html:not(.hg-off-upgrade) #gb [data-rp-onramp-container]:has(
+  [data-promo-type][data-action-behavior*="utm_campaign=upgrade_ogb"] button[role="link"]
+),
+
+/* Calendar puts both button variants inside the campaign wrapper. */
+html:not(.hg-off-upgrade) #gb [jscontroller="R37uce"][data-action-behavior*="utm_campaign=upgrade_ogb"]:has(button[role="link"]) {
   display: none !important;
 }

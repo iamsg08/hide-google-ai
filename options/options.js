@@ -24,7 +24,7 @@
       ['aimode', 'AI Mode button, tab and shortcuts', 'Hides the homepage button, AI shortcuts under search and the results tab.']
     ]},
     { title: 'Promotions', items: [
-      ['upgrade', 'Upgrade button', 'The top-right Upgrade button in Gmail, Drive and Sheets.']
+      ['upgrade', 'Upgrade button', 'The top-right Upgrade button in Gmail, Drive, Sheets and Calendar.']
     ]}
   ];
 

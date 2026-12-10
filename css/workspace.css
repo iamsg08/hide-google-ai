@@ -1,5 +1,10 @@
 /* Docs, Sheets, Slides. Each rule is active unless html has hg-off-<feature>. */
 
+/* Sheets reserves a title-bar slot for this campaign. */
+html:not(.hg-off-upgrade) #docs-titlebar-container.docs-branding-spreadsheets #workspace-onegoogle-pep-container:has(
+  [data-action-behavior*="utm_campaign=upgrade_ogb"] button[role="link"]
+),
+
 /* Gemini side panel */
 html:not(.hg-off-panel) .appsElementsSidekickRoot,
 html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
