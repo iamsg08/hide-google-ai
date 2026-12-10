@@ -2,26 +2,12 @@
 
 - Hide **Gemini** and **Upgrade** buttons in Google apps, plus **AI Mode** and **AI Overviews** on Google Search.
 
+## Workspace buttons
+
 [![Gmail, Drive, and Sheets toolbars before and after hiding Gemini and Upgrade. Settings and the Google apps menu remain visible.](docs/screenshots/workspace-preview.png)](docs/screenshots/workspace-preview.png)
 
-- The previews use Chrome test pages built from the inspected toolbars. [Live app screenshots](#live-app-screenshots)
-
-## Install in Chrome
-
-1. Sign in to GitHub with access to this private repo, then download and unzip the extension. [Download ZIP](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
-2. Open `chrome://extensions` in desktop Chrome and turn on **Developer mode**.
-3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
-4. Refresh your open Google tabs.
-
-- **Already installed?** Update the files in the same folder, click **Reload** on the extension card, then refresh your Google tabs.
-- Keep the folder where Chrome loaded it. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
-
-## Choose what to hide
-
-- Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
-- All 13 options start checked. Uncheck an item to show it again on open tabs. Changes save automatically.
-- **Gemini toolbar button** covers **Ask Gemini** and **Try Gemini** in Gmail, Drive, Docs, Sheets, and Slides.
-- **Promotions → Upgrade button** covers the top-right Upgrade button in Gmail, Drive, and Sheets.
+- **Gemini toolbar button** hides **Ask Gemini** and **Try Gemini** in Gmail, Drive, Docs, Sheets, and Slides.
+- **Upgrade button** hides the top-right Upgrade button in Gmail, Drive, and Sheets.
 
 ## Google Search
 
@@ -31,6 +17,14 @@
 - **AI Overview** has its own toggle. Regular results and **I’m Feeling Lucky** stay available.
 - Open the Google homepage directly to try the homepage example. [Google.com](https://www.google.com/)
 - Chrome manages the separate AI Mode button on its built-in New Tab page (`chrome://newtab`). [Chrome’s New Tab AI Mode guide](https://support.google.com/chrome/answer/17025061?hl=en)
+- The previews above use Chrome test pages built from inspected Google controls. [Live app screenshots](#live-app-screenshots)
+
+## Extension options
+
+[![All 13 extension options, grouped by Workspace editors, Drive, Gmail, Google Search, and Promotions.](docs/screenshots/extension-options.png)](docs/screenshots/extension-options.png)
+
+- Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
+- All 13 options start checked. Uncheck an item to show it again on open tabs. Changes save automatically.
 
 ## Supported controls
 
@@ -75,6 +69,16 @@
 
 - I got tired of Gemini buttons and prompts showing up in apps I use for work.
 - I keep this personal copy so I can choose what to hide and update the rules when Google changes its apps.
+
+## Install in Chrome
+
+1. Download the extension and unzip it. [Download ZIP](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
+2. Open `chrome://extensions` in desktop Chrome and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
+4. Refresh your open Google tabs.
+
+- **Already installed?** Update the files in the same folder, click **Reload** on the extension card, then refresh your Google tabs.
+- Keep the folder where Chrome loaded it. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
 ## Credits
 
