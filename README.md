@@ -2,6 +2,12 @@
 
 A Chrome extension that hides selected Gemini and AI controls on Google Search and in Google Workspace. It changes what you see on supported pages. Google account settings and Chrome’s own Gemini controls are outside its scope.
 
+Google keeps putting Gemini buttons and prompts in apps I use to get work done. I wanted a way to hide the ones I never reach for. I put the original extension on GitHub as a private project so I can maintain it myself and make the changes I want as Google’s apps evolve.
+
+## Credits
+
+Thanks to the **Linus Tech Tips team** for creating the original **Hide Gemini in Google Workspace 1.4.0** extension, to **MichaelLMG** for posting the release, and to the **LTT community** for sharing it. The LTT release post says the original extension was released into the public domain. The first commit in this repo preserves the downloaded extension as the starting point for my changes. [Original LTT YouTube video](https://www.youtube.com/watch?v=HM4pCw4nrFY) · [LTT forum release and discussion](https://linustechtips.com/topic/1645121-ai-ruined-google-docs-i-removed-it/)
+
 ## Install in Chrome
 
 1. Sign in to GitHub with access to [the private repository](https://github.com/iamsg08/hide-google-ai), then choose **Code → Download ZIP**. [Download ZIP directly](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
@@ -64,7 +70,3 @@ The Docs floating prompt bar, **Listen to this tab**, and Gmail’s **Help me wr
 ## Quick check
 
 Open a Google Doc that shows **Ask Gemini**, or open Google Search results that show an **AI Overview**. Toggle the corresponding checkbox in **Extension options** and watch the element reappear or disappear on the open tab. Google can vary the features it shows by account and region, and changes to its pages can break existing hiding rules.
-
-## Baseline
-
-This repository started from a downloaded copy of **Hide Gemini in Google Workspace 1.4.0**. Its original source and license are unverified. The first commit preserves the downloaded files for comparison.
