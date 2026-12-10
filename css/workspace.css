@@ -4,9 +4,6 @@
 html:not(.hg-off-panel) .appsElementsSidekickRoot,
 html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
 
-/* "Ask Gemini" button, top right */
-html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
-
 /* Docs bottom bar */
 html:not(.hg-off-bottombar) .kixWizBarkickWrapper,
 html:not(.hg-off-bottombar) .kixWizBarkickContainer,

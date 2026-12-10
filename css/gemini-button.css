@@ -1,0 +1,9 @@
+/* Workspace header controls include both Ask Gemini and Try Gemini. */
+html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
+html:not(.hg-off-askbutton)
+  :is(#gb, #docs-titlebar-container)
+  div[jscontroller="EdTKdf"]:has(
+    button:is([jsname="J4YcA"], [aria-label="Ask Gemini" i], [aria-label="Try Gemini" i])
+  ) {
+  display: none !important;
+}

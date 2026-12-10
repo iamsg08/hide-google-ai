@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Hide Google AI",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Hides selected Gemini controls and Upgrade buttons in Google apps, with per-feature toggles.",
   "permissions": [
     "storage"
@@ -23,7 +23,8 @@
         "https://docs.google.com/presentation/*"
       ],
       "css": [
-        "css/workspace.css"
+        "css/workspace.css",
+        "css/gemini-button.css"
       ],
       "js": [
         "js/defaults.js",
@@ -36,7 +37,8 @@
         "https://drive.google.com/*"
       ],
       "css": [
-        "css/drive.css"
+        "css/drive.css",
+        "css/gemini-button.css"
       ],
       "js": [
         "js/defaults.js",
@@ -49,7 +51,8 @@
         "https://mail.google.com/*"
       ],
       "css": [
-        "css/gmail.css"
+        "css/gmail.css",
+        "css/gemini-button.css"
       ],
       "js": [
         "js/defaults.js",

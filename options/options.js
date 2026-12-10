@@ -5,7 +5,7 @@
   const GROUPS = [
     { title: 'Docs, Sheets and Slides', items: [
       ['panel', 'Gemini side panel', 'The large sidebar (also applies in Drive, Gmail and Search).'],
-      ['askbutton', '"Ask Gemini" button', 'Top-right button (also applies in Drive and Gmail).'],
+      ['askbutton', 'Gemini toolbar button', 'Hides Ask Gemini and Try Gemini in Docs, Sheets, Slides, Drive and Gmail.'],
       ['bottombar', 'Bottom bar (Docs)', 'The floating prompt bar with "Match doc format" chips.'],
       ['refine', '"Refine" in selection popup', 'The Gemini button that appears when you select text.'],
       ['menus', 'Menu entries', 'The "Gemini" menubar item, Gemini/AI items in menus (Tools, Insert, Slide, cell right-click) and the Slides "Create a slide" toolbar button.'],
@@ -21,7 +21,7 @@
     ]},
     { title: 'Google Search', items: [
       ['overview', 'AI Overview', 'The AI answer block above results.'],
-      ['aimode', '"AI Mode" button and tab', 'Entry points to AI Mode.']
+      ['aimode', 'AI Mode button, tab and shortcuts', 'Hides the homepage button, AI shortcuts under search and the results tab.']
     ]},
     { title: 'Promotions', items: [
       ['upgrade', 'Upgrade button', 'The top-right Upgrade button in Gmail, Drive and Sheets.']

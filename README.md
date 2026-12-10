@@ -1,8 +1,10 @@
 # Hide Google AI
 
-- Hides **AI Overviews**, **Gemini buttons and panels**, and **Upgrade buttons** in supported Google apps in Chrome.
+- Hide **Gemini** and **Upgrade** buttons in Google apps, plus **AI Mode** and **AI Overviews** on Google Search.
 
-[![Before and after in Chrome. The AI Overview gives way to regular search results, and the Gemini menu disappears from Google Docs.](docs/screenshots/overview.png)](docs/screenshots/overview.png)
+[![Gmail, Drive, and Sheets toolbars before and after hiding Gemini and Upgrade. Settings and the Google apps menu remain visible.](docs/screenshots/workspace-preview.png)](docs/screenshots/workspace-preview.png)
+
+- The previews use Chrome test pages built from the inspected toolbars. [Live app screenshots](#live-app-screenshots)
 
 ## Install in Chrome
 
@@ -18,23 +20,32 @@
 
 - Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
 - All 13 options start checked. Uncheck an item to show it again on open tabs. Changes save automatically.
-- **Promotions → Upgrade button** controls the top-right Upgrade button in Gmail, Drive, and Sheets.
+- **Gemini toolbar button** covers **Ask Gemini** and **Try Gemini** in Gmail, Drive, Docs, Sheets, and Slides.
+- **Promotions → Upgrade button** covers the top-right Upgrade button in Gmail, Drive, and Sheets.
+
+## Google Search
+
+[![Google Search before and after hiding AI controls. The AI Mode button, AI shortcuts, AI Mode results tab, and AI Overview disappear.](docs/screenshots/search-preview.png)](docs/screenshots/search-preview.png)
+
+- **AI Mode button, tab and shortcuts** hides the homepage button, the **Create images**, **Ask about files**, and **Brainstorm** shortcuts, and the results tab.
+- **AI Overview** has its own toggle. Regular results and **I’m Feeling Lucky** stay available.
+- Open the Google homepage directly to try the homepage example. [Google.com](https://www.google.com/)
 
 ## Supported controls
 
-- **Google Search** — AI Overviews, matching AI Mode controls, and Gemini panels and buttons on `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`.
+- **Google Search** — AI Overviews, AI Mode controls, and matching Gemini panels and buttons on `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`.
 - **Google Docs** — Gemini side panel, Ask Gemini, floating prompt bar, Refine, Gemini menu entries, and Listen to this tab.
 - **Google Sheets** — Gemini side panel, Ask Gemini, Upgrade, and Gemini menu items such as Fill column with Gemini.
 - **Google Slides** — Gemini side panel, Ask Gemini, AI menu items, Create a slide, and the image and video generation buttons.
 - **Google Drive** — Gemini side panel, Ask Gemini button and chip, Upgrade, and Gemini entries in the file context menu.
-- **Gmail** — Gemini side panel, Ask Gemini, Upgrade, and Help me write in the compose toolbar.
+- **Gmail** — Gemini side panel, Ask Gemini or Try Gemini, Upgrade, and Help me write in the compose toolbar.
 
-## More before-and-after screenshots
+## Live app screenshots
 
 <details>
-<summary>See five live Chrome comparisons and QA notes</summary>
+<summary>See five Chrome comparisons from the original 1.4.0 check</summary>
 
-- **Search** — The AI Overview disappeared. The AI Mode tab stayed visible on the tested layout.
+- **Search** — This capture shows the AI Overview toggle. Version 1.6.0 also targets the AI Mode tab visible here.
 
   [![Google Search with an AI Overview on the left and regular results on the right.](docs/screenshots/search-comparison.png)](docs/screenshots/search-comparison.png)
 
@@ -54,7 +65,7 @@
 
   [![Google Drive toolbar and file context menu with Ask Gemini visible on the left and hidden on the right.](docs/screenshots/drive-comparison.png)](docs/screenshots/drive-comparison.png)
 
-- Captured with version 1.4.0 on 10 December 2026. The Docs floating prompt bar, Listen to this tab, and Gmail’s Help me write were unavailable in the tested views. Gmail’s Try Gemini button stayed visible.
+- The Docs floating prompt bar, Listen to this tab, and Gmail’s Help me write were unavailable in those views.
 - Google’s layout and available controls can vary by account and region.
 
 </details>

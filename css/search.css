@@ -9,6 +9,17 @@ html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
 html:not(.hg-off-aimode) button[jsname="B6rgad"][jscontroller="jNZDL"],
 html:not(.hg-off-aimode) [role="button"][aria-label="AI Mode" i],
 html:not(.hg-off-aimode) button[aria-label="AI Mode" i],
-html:not(.hg-off-aimode) a[aria-label="AI Mode" i] {
+html:not(.hg-off-aimode) a[aria-label="AI Mode" i],
+
+/* Homepage search box and the three AI shortcuts below it. */
+html:not(.hg-off-aimode) form[action="/search"] button[jsname="Evvtdf"],
+html:not(.hg-off-aimode) form[action="/search"] [role="button"][data-azi]:is(
+  [jsname="pLYtdd"], [jsname="KrqAEf"], [jsname="aG66rb"]
+),
+
+/* The results tab has a search URL but can lack an accessible label. */
+html:not(.hg-off-aimode) :is(nav, [role="navigation"], #hdtb) [role="listitem"]:has(
+  a[href^="/search?"]:is([href*="?udm=50&"], [href*="&udm=50&"], [href$="?udm=50"], [href$="&udm=50"])
+) {
   display: none !important;
 }

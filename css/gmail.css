@@ -2,7 +2,6 @@
 html:not(.hg-off-panel) .appsElementsSidekickRoot,
 html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
 
-html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
 html:not(.hg-off-askbutton) div[jscontroller="EdTKdf"]:has(button[aria-label="Ask Gemini"]),
 html:not(.hg-off-askbutton) div:has(> div[jscontroller="EdTKdf"] button[aria-label="Ask Gemini"]),
 
