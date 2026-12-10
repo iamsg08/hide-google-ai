@@ -1,0 +1,8 @@
+/* Hide the header promotion and its spacing using Google's campaign marker. */
+html:not(.hg-off-upgrade)
+  :is(#gb, #docs-titlebar-container.docs-branding-spreadsheets #workspace-onegoogle-pep-container)
+  [data-rp-onramp-container]:has(
+    [data-promo-type][data-action-behavior*="utm_campaign=upgrade_ogb"] button[role="link"]
+  ) {
+  display: none !important;
+}

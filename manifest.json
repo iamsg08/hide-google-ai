@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Hide Google AI",
-  "version": "1.4.0",
-  "description": "Hides Gemini and AI UI elements in Google Docs, Sheets, Slides, Drive, Gmail and Search, with per-feature toggles.",
+  "version": "1.5.0",
+  "description": "Hides selected Gemini controls and Upgrade buttons in Google apps, with per-feature toggles.",
   "permissions": [
     "storage"
   ],
@@ -70,6 +70,17 @@
       "js": [
         "js/defaults.js",
         "js/content.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://drive.google.com/*",
+        "https://docs.google.com/spreadsheets/*"
+      ],
+      "css": [
+        "css/upgrade.css"
       ],
       "run_at": "document_start"
     }

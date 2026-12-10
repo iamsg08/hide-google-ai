@@ -22,6 +22,9 @@
     { title: 'Google Search', items: [
       ['overview', 'AI Overview', 'The AI answer block above results.'],
       ['aimode', '"AI Mode" button and tab', 'Entry points to AI Mode.']
+    ]},
+    { title: 'Promotions', items: [
+      ['upgrade', 'Upgrade button', 'The top-right Upgrade button in Gmail, Drive and Sheets.']
     ]}
   ];
 

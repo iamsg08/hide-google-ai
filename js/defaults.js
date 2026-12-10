@@ -12,5 +12,6 @@ var HG_DEFAULTS = {
   overview: true,   // Search AI Overview
   aimode: true,     // Search "AI Mode" button/tab
   listen: true,     // Docs "Listen to this tab" toolbar button
-  sidetools: true   // Slides side-rail "Generate an image" / "Turn into video"
+  sidetools: true,  // Slides side-rail "Generate an image" / "Turn into video"
+  upgrade: true    // Upgrade button in Gmail, Drive and Sheets
 };

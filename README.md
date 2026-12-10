@@ -1,6 +1,6 @@
 # Hide Google AI
 
-A Chrome extension that hides selected Gemini and AI controls on Google Search and in Google Workspace. It changes what you see on supported pages. Google account settings and Chrome’s own Gemini controls are outside its scope.
+A Chrome extension that hides selected Gemini controls, AI features, and Upgrade buttons in Google apps. Google account settings and Chrome’s own Gemini controls are outside its scope.
 
 Google keeps putting Gemini buttons and prompts in apps I use to get work done. I wanted a way to hide the ones I never reach for. I put the original extension on GitHub as a private project so I can maintain it myself and make the changes I want as Google’s apps evolve.
 
@@ -18,18 +18,20 @@ Thanks to the **Linus Tech Tips team** for creating the original **Hide Gemini i
 
 Keep the extracted folder at the same path while using the extension. Chrome loads it directly, with no build or dependencies to install. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
+If your unpacked extension already points to this repository, update the files, click **Reload** on the extension’s card, and refresh any open Google tabs.
+
 ## What it targets
 
 | Google app | Elements the extension targets |
 | --- | --- |
 | Search | AI Overviews, AI Mode buttons and tabs, and matching Gemini panel and button elements. Search support covers `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`. |
 | Docs | The Gemini side panel and **Ask Gemini** button, the floating prompt bar, **Refine** in the selection popup, Gemini menu entries such as **Help me write**, and **Listen to this tab**. |
-| Sheets | The Gemini side panel and **Ask Gemini** button, plus Gemini menu entries such as **Fill column with Gemini** and **Analyze with Gemini**. |
+| Sheets | The Gemini side panel, **Ask Gemini** and **Upgrade** buttons, and Gemini menu entries such as **Fill column with Gemini** and **Analyze with Gemini**. |
 | Slides | The Gemini side panel and **Ask Gemini** button, AI menu items, the **Create a slide** toolbar button, and the side controls **Generate an image** and **Turn into video**. |
-| Drive | The Gemini side panel, **Ask Gemini** button and chip, and matching Gemini entries in the file context menu. |
-| Gmail | The Gemini side panel, **Ask Gemini** button, and **Help me write** in the compose toolbar. |
+| Drive | The Gemini side panel, **Ask Gemini** button and chip, **Upgrade** button, and matching Gemini entries in the file context menu. |
+| Gmail | The Gemini side panel, **Ask Gemini** and **Upgrade** buttons, and **Help me write** in the compose toolbar. |
 
-All 12 hiding options start enabled. To show an item again, go to `chrome://extensions`, open **Details → Extension options** for **Hide Google AI**, and uncheck that item. Settings save automatically. Some options apply across multiple apps.
+All 13 hiding options start enabled. To show an item again, go to `chrome://extensions`, open **Details → Extension options** for **Hide Google AI**, and uncheck that item. Settings save automatically. The **Upgrade button** option under **Promotions** applies to Gmail, Drive, and Sheets.
 
 ## Before and after
 
