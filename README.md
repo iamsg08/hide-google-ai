@@ -1,74 +1,71 @@
 # Hide Google AI
 
-A Chrome extension that hides selected Gemini controls, AI features, and Upgrade buttons in Google apps. Google account settings and Chrome’s own Gemini controls are outside its scope.
+- Hides **AI Overviews**, **Gemini buttons and panels**, and **Upgrade buttons** in supported Google apps in Chrome.
 
-Google keeps putting Gemini buttons and prompts in apps I use to get work done. I wanted a way to hide the ones I never reach for. I put the original extension on GitHub as a private project so I can maintain it myself and make the changes I want as Google’s apps evolve.
-
-## Credits
-
-Thanks to the **Linus Tech Tips team** for creating the original **Hide Gemini in Google Workspace 1.4.0** extension, to **MichaelLMG** for posting the release, and to the **LTT community** for sharing it. The LTT release post says the original extension was released into the public domain. The first commit in this repo preserves the downloaded extension as the starting point for my changes. [Original LTT YouTube video](https://www.youtube.com/watch?v=HM4pCw4nrFY) · [LTT forum release and discussion](https://linustechtips.com/topic/1645121-ai-ruined-google-docs-i-removed-it/)
+[![Before and after in Chrome. The AI Overview gives way to regular search results, and the Gemini menu disappears from Google Docs.](docs/screenshots/overview.png)](docs/screenshots/overview.png)
 
 ## Install in Chrome
 
-1. Sign in to GitHub with access to [the private repository](https://github.com/iamsg08/hide-google-ai), then choose **Code → Download ZIP**. [Download ZIP directly](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
-2. Extract the ZIP.
-3. In desktop Chrome, open `chrome://extensions` and turn on **Developer mode**.
-4. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
-5. Refresh any open Google tabs you want the extension to affect.
+1. Sign in to GitHub with access to this private repo, then download and unzip the extension. [Download ZIP](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
+2. Open `chrome://extensions` in desktop Chrome and turn on **Developer mode**.
+3. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
+4. Refresh your open Google tabs.
 
-Keep the extracted folder at the same path while using the extension. Chrome loads it directly, with no build or dependencies to install. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
+- **Already installed?** Update the files in the same folder, click **Reload** on the extension card, then refresh your Google tabs.
+- Keep the folder where Chrome loaded it. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
-If your unpacked extension already points to this repository, update the files, click **Reload** on the extension’s card, and refresh any open Google tabs.
+## Choose what to hide
 
-## What it targets
+- Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
+- All 13 options start checked. Uncheck an item to show it again on open tabs. Changes save automatically.
+- **Promotions → Upgrade button** controls the top-right Upgrade button in Gmail, Drive, and Sheets.
 
-| Google app | Elements the extension targets |
-| --- | --- |
-| Search | AI Overviews, AI Mode buttons and tabs, and matching Gemini panel and button elements. Search support covers `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`. |
-| Docs | The Gemini side panel and **Ask Gemini** button, the floating prompt bar, **Refine** in the selection popup, Gemini menu entries such as **Help me write**, and **Listen to this tab**. |
-| Sheets | The Gemini side panel, **Ask Gemini** and **Upgrade** buttons, and Gemini menu entries such as **Fill column with Gemini** and **Analyze with Gemini**. |
-| Slides | The Gemini side panel and **Ask Gemini** button, AI menu items, the **Create a slide** toolbar button, and the side controls **Generate an image** and **Turn into video**. |
-| Drive | The Gemini side panel, **Ask Gemini** button and chip, **Upgrade** button, and matching Gemini entries in the file context menu. |
-| Gmail | The Gemini side panel, **Ask Gemini** and **Upgrade** buttons, and **Help me write** in the compose toolbar. |
+## Supported controls
 
-All 13 hiding options start enabled. To show an item again, go to `chrome://extensions`, open **Details → Extension options** for **Hide Google AI**, and uncheck that item. Settings save automatically. The **Upgrade button** option under **Promotions** applies to Gmail, Drive, and Sheets.
+- **Google Search** — AI Overviews, matching AI Mode controls, and Gemini panels and buttons on `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`.
+- **Google Docs** — Gemini side panel, Ask Gemini, floating prompt bar, Refine, Gemini menu entries, and Listen to this tab.
+- **Google Sheets** — Gemini side panel, Ask Gemini, Upgrade, and Gemini menu items such as Fill column with Gemini.
+- **Google Slides** — Gemini side panel, Ask Gemini, AI menu items, Create a slide, and the image and video generation buttons.
+- **Google Drive** — Gemini side panel, Ask Gemini button and chip, Upgrade, and Gemini entries in the file context menu.
+- **Gmail** — Gemini side panel, Ask Gemini, Upgrade, and Help me write in the compose toolbar.
 
-## Before and after
+## More before-and-after screenshots
 
-These screenshots show the live Chrome check for version 1.4.0 on 10 December 2026. The left side shows hiding off and the right side shows hiding on. Click an image to see it at full size.
+<details>
+<summary>See five live Chrome comparisons and QA notes</summary>
 
-### Google Search
+- **Search** — The AI Overview disappeared. The AI Mode tab stayed visible on the tested layout.
 
-The AI Overview disappeared and the standard results moved up. The AI Mode tab stayed visible on this Google Search layout.
+  [![Google Search with an AI Overview on the left and regular results on the right.](docs/screenshots/search-comparison.png)](docs/screenshots/search-comparison.png)
 
-[![Google Search with an AI Overview on the left and standard results on the right. The AI Mode tab is visible on both sides.](docs/screenshots/search-comparison.png)](docs/screenshots/search-comparison.png)
+- **Docs** — The Gemini menu, Ask Gemini button, and Refine control disappeared.
 
-### Google Docs
+  [![Google Docs menu, toolbar, and selection controls before and after hiding.](docs/screenshots/docs-comparison.png)](docs/screenshots/docs-comparison.png)
 
-The Gemini menu, Ask Gemini toolbar button, and Refine control disappeared.
+- **Sheets** — The sheet filled the space left by the Gemini side panel.
 
-[![Google Docs menu, toolbar, and selected-text views with Gemini controls visible on the left and hidden on the right.](docs/screenshots/docs-comparison.png)](docs/screenshots/docs-comparison.png)
+  [![Google Sheets with a Gemini side panel on the left and a full-width sheet on the right.](docs/screenshots/sheets-comparison.png)](docs/screenshots/sheets-comparison.png)
 
-### Google Sheets
+- **Slides** — The image and video generation icons disappeared from the side rail.
 
-The Gemini side panel disappeared and the sheet filled the space.
+  [![Google Slides side rail with its generation icons visible on the left and hidden on the right.](docs/screenshots/slides-comparison.png)](docs/screenshots/slides-comparison.png)
 
-[![Google Sheets with its Gemini side panel open on the left and the sheet filling the space on the right.](docs/screenshots/sheets-comparison.png)](docs/screenshots/sheets-comparison.png)
+- **Drive** — Ask Gemini disappeared from the toolbar and file context menu. The separate chip above the file list stayed visible.
 
-### Google Slides
+  [![Google Drive toolbar and file context menu with Ask Gemini visible on the left and hidden on the right.](docs/screenshots/drive-comparison.png)](docs/screenshots/drive-comparison.png)
 
-The Generate an image and Turn into video icons disappeared from the side rail.
+- Captured with version 1.4.0 on 10 December 2026. The Docs floating prompt bar, Listen to this tab, and Gmail’s Help me write were unavailable in the tested views. Gmail’s Try Gemini button stayed visible.
+- Google’s layout and available controls can vary by account and region.
 
-[![Two views of the Google Slides side rail with the generation icons visible on the left and hidden on the right.](docs/screenshots/slides-comparison.png)](docs/screenshots/slides-comparison.png)
+</details>
 
-### Google Drive
+## Why I maintain this
 
-Ask Gemini disappeared from the top toolbar and the file context menu. The separate Ask Gemini chip above the file list stayed visible in this check.
+- I got tired of Gemini buttons and prompts showing up in apps I use for work.
+- I keep this personal copy so I can choose what to hide and update the rules when Google changes its apps.
 
-[![Google Drive toolbar and file context menu with Ask Gemini visible on the left and hidden on the right.](docs/screenshots/drive-comparison.png)](docs/screenshots/drive-comparison.png)
+## Credits
 
-The Docs floating prompt bar, **Listen to this tab**, and Gmail’s **Help me write** were unavailable in the views tested. Gmail’s **Try Gemini** button stayed visible.
-
-## Quick check
-
-Open a Google Doc that shows **Ask Gemini**, or open Google Search results that show an **AI Overview**. Toggle the corresponding checkbox in **Extension options** and watch the element reappear or disappear on the open tab. Google can vary the features it shows by account and region, and changes to its pages can break existing hiding rules.
+- **Linus Tech Tips** created the original **Hide Gemini in Google Workspace 1.4.0** extension. [Original YouTube video](https://www.youtube.com/watch?v=HM4pCw4nrFY)
+- **MichaelLMG** posted the public-domain release. Thanks to the **LTT community** for sharing it. [LTT forum release and discussion](https://linustechtips.com/topic/1645121-ai-ruined-google-docs-i-removed-it/)
+- The first commit preserves the downloaded extension as the baseline for this project.
