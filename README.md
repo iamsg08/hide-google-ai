@@ -30,6 +30,7 @@
 - **AI Mode button, tab and shortcuts** hides the homepage button, the **Create images**, **Ask about files**, and **Brainstorm** shortcuts, and the results tab.
 - **AI Overview** has its own toggle. Regular results and **I’m Feeling Lucky** stay available.
 - Open the Google homepage directly to try the homepage example. [Google.com](https://www.google.com/)
+- Chrome manages the separate AI Mode button on its built-in New Tab page (`chrome://newtab`). [Chrome’s New Tab AI Mode guide](https://support.google.com/chrome/answer/17025061?hl=en)
 
 ## Supported controls
 
