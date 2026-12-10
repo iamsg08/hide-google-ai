@@ -12,9 +12,9 @@ A Chrome extension that hides selected Gemini and AI controls on Google Search a
 
 Keep the extracted folder at the same path while using the extension. Chrome loads it directly, with no build or dependencies to install. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
-## What it hides today
+## What it targets
 
-| Google app | Elements it hides |
+| Google app | Elements the extension targets |
 | --- | --- |
 | Search | AI Overviews, AI Mode buttons and tabs, and matching Gemini panel and button elements. Search support covers `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`. |
 | Docs | The Gemini side panel and **Ask Gemini** button, the floating prompt bar, **Refine** in the selection popup, Gemini menu entries such as **Help me write**, and **Listen to this tab**. |
@@ -24,6 +24,42 @@ Keep the extracted folder at the same path while using the extension. Chrome loa
 | Gmail | The Gemini side panel, **Ask Gemini** button, and **Help me write** in the compose toolbar. |
 
 All 12 hiding options start enabled. To show an item again, go to `chrome://extensions`, open **Details → Extension options** for **Hide Google AI**, and uncheck that item. Settings save automatically. Some options apply across multiple apps.
+
+## Before and after
+
+These screenshots show the live Chrome check for version 1.4.0 on 10 December 2026. The left side shows hiding off and the right side shows hiding on. Click an image to see it at full size.
+
+### Google Search
+
+The AI Overview disappeared and the standard results moved up. The AI Mode tab stayed visible on this Google Search layout.
+
+[![Google Search with an AI Overview on the left and standard results on the right. The AI Mode tab is visible on both sides.](docs/screenshots/search-comparison.png)](docs/screenshots/search-comparison.png)
+
+### Google Docs
+
+The Gemini menu, Ask Gemini toolbar button, and Refine control disappeared.
+
+[![Google Docs menu, toolbar, and selected-text views with Gemini controls visible on the left and hidden on the right.](docs/screenshots/docs-comparison.png)](docs/screenshots/docs-comparison.png)
+
+### Google Sheets
+
+The Gemini side panel disappeared and the sheet filled the space.
+
+[![Google Sheets with its Gemini side panel open on the left and the sheet filling the space on the right.](docs/screenshots/sheets-comparison.png)](docs/screenshots/sheets-comparison.png)
+
+### Google Slides
+
+The Generate an image and Turn into video icons disappeared from the side rail.
+
+[![Two views of the Google Slides side rail with the generation icons visible on the left and hidden on the right.](docs/screenshots/slides-comparison.png)](docs/screenshots/slides-comparison.png)
+
+### Google Drive
+
+Ask Gemini disappeared from the top toolbar and the file context menu. The separate Ask Gemini chip above the file list stayed visible in this check.
+
+[![Google Drive toolbar and file context menu with Ask Gemini visible on the left and hidden on the right.](docs/screenshots/drive-comparison.png)](docs/screenshots/drive-comparison.png)
+
+The Docs floating prompt bar, **Listen to this tab**, and Gmail’s **Help me write** were unavailable in the views tested. Gmail’s **Try Gemini** button stayed visible.
 
 ## Quick check
 
