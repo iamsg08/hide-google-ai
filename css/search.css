@@ -6,7 +6,8 @@ html:not(.hg-off-panel) .appsElementsSidekickRoot,
 html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
 html:not(.hg-off-askbutton) .appsElementsSidekickEntryPointRoot,
 
-html:not(.hg-off-aimode) button[jsname="B6rgad"][jscontroller="jNZDL"],
+/* Google can put this hook on the button or its search-box container. */
+html:not(.hg-off-aimode) [jsname="B6rgad"][jscontroller="jNZDL"],
 html:not(.hg-off-aimode) [role="button"][aria-label="AI Mode" i],
 html:not(.hg-off-aimode) button[aria-label="AI Mode" i],
 html:not(.hg-off-aimode) a[aria-label="AI Mode" i],
