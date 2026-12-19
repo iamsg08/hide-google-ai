@@ -5,6 +5,11 @@ html:not(.hg-off-panel) .docsSidekickSideSheetRoot,
 html:not(.hg-off-askbutton) div[jscontroller="EdTKdf"]:has(button[aria-label="Ask Gemini"]),
 html:not(.hg-off-askbutton) div:has(> div[jscontroller="EdTKdf"] button[aria-label="Ask Gemini"]),
 
+/* Gmail also uses a dedicated toolbar container for the newer Gemini button. */
+html:not(.hg-off-askbutton) #gb div[jscontroller="xdV2Hc"]:has(
+  button:is([aria-label="Ask Gemini" i], [aria-label="Try Gemini" i])
+),
+
 html:not(.hg-off-compose) [command="sdt"],
 html:not(.hg-off-compose) div[role="button"][aria-label^="Help me write" i],
 html:not(.hg-off-compose) div[role="button"][data-tooltip^="Help me write" i] {
