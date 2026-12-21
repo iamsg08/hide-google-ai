@@ -1,72 +1,119 @@
-# Hide Google AI
+<p align="center">
+  <img src="icons/icon-128.png" alt="Hide Google AI" width="72">
+</p>
 
-- Hide **Gemini** and **Upgrade** buttons in Google apps, **AI Mode** and **AI Overviews** on Google Search, and **Ask YouTube** in YouTube search.
+<h1 align="center">Hide Google AI</h1>
 
-## Workspace buttons
+<p align="center">
+  A Chrome extension to hide Gemini, AI Mode, AI Overviews, Ask YouTube and Upgrade buttons in supported Google apps.
+</p>
 
-[![Gmail, Drive, and Sheets toolbars before and after hiding Gemini and Upgrade. Settings and the Google apps menu remain visible.](docs/screenshots/workspace-preview.png)](docs/screenshots/workspace-preview.png)
+<p align="center">
+  <strong><a href="https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip">Download ZIP</a></strong>
+  · <a href="#what-it-removes">What it removes</a>
+  · <a href="#install-in-chrome">Install in Chrome</a>
+  · <a href="#extension-options">Extension options</a>
+</p>
 
-- **Gemini toolbar button** hides **Ask Gemini** and **Try Gemini** in Gmail, Drive, Docs, Sheets, and Slides.
-- **Upgrade button** hides the top-right Upgrade button in Gmail, Drive, Sheets, and Calendar.
+## What it removes
 
-## Google Search
+### Google Workspace
 
-[![Google Search before and after hiding AI controls. The AI Mode button, AI shortcuts, AI Mode results tab, and AI Overview disappear.](docs/screenshots/search-preview.png)](docs/screenshots/search-preview.png)
+<p align="center">
+  <a href="docs/screenshots/workspace-preview.png"><img src="docs/screenshots/workspace-preview.png" alt="Gmail, Drive and Sheets toolbars before and after hiding Gemini and Upgrade" width="908"></a>
+</p>
 
-- **AI Mode button, tab and shortcuts** hides the homepage button, the **Create images**, **Ask about files**, and **Brainstorm** shortcuts, and the results tab.
-- **AI Overview** has its own toggle. Regular results and **I’m Feeling Lucky** stay available.
-- Open the Google homepage directly to try the homepage example. [Google.com](https://www.google.com/)
-- Chrome manages the separate AI Mode button on its built-in New Tab page (`chrome://newtab`). [Chrome’s New Tab AI Mode guide](https://support.google.com/chrome/answer/17025061?hl=en)
-- The previews above use Chrome test pages built from inspected Google controls. [Live app screenshots](#live-app-screenshots)
+- **Gmail** — Ask Gemini, Try Gemini, Gemini side panel, Upgrade and Help me write.
+- **Google Drive** — Ask Gemini toolbar button and chip, Gemini side panel, Gemini file-menu entries and Upgrade.
+- **Google Sheets** — Gemini toolbar and side panel, Upgrade and Gemini menu items such as Fill column with Gemini.
+- **Google Docs** — Gemini toolbar, side panel and menu, floating prompt bar, Refine and Listen to this tab.
+- **Google Slides** — Gemini toolbar, side panel and menus, Create a slide, Generate an image and Turn into video.
+- **Google Calendar** — Upgrade button in the calendar toolbar.
 
-## YouTube
+### Google Search
 
-- **Ask YouTube** hides the AI button in the search bar and the AI question suggestions in the dropdown. Ordinary search and search suggestions stay available.
+<p align="center">
+  <a href="docs/screenshots/search-preview.png"><img src="docs/screenshots/search-preview.png" alt="Google homepage and results with AI Mode, AI shortcuts and AI Overviews hidden" width="908"></a>
+</p>
+
+- **AI Mode** — button in the search bar and tab in the search results.
+- **AI shortcuts** — Create images, Ask about files and Brainstorm below the search bar.
+- **AI Overviews** — the AI answer block above regular search results.
+- **Gemini** — matching panels and buttons.
+
+Supported on `www.google.com`, `www.google.com.au`, `www.google.co.uk` and `www.google.ca`. Chrome manages the separate AI Mode button on its built-in New Tab page (`chrome://newtab`). [Chrome’s New Tab AI Mode guide](https://support.google.com/chrome/answer/17025061?hl=en)
+
+### YouTube
+
+<p align="center">
+  <a href="docs/screenshots/youtube-preview.png"><img src="docs/screenshots/youtube-preview.png" alt="Ask YouTube button and AI question suggestions before and after hiding, in idle and focused search bars" width="908"></a>
+</p>
+
+- **Ask YouTube** — hides the button in the search bar, both when idle and when focused.
+- **AI question suggestions** — hides the Ask YouTube section in the search dropdown.
+- Regular search, search suggestions and voice search stay available.
+
+Version 1.8.1 was verified on YouTube's live homepage in Chrome.
+
+*The comparisons above are Chrome test pages showing the behaviour of the extension against inspected controls. [Live app screenshots](#live-app-screenshots)*
+
+## Install in Chrome
+
+1. [Download ZIP](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip) and extract it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and select the folder containing `manifest.json`.
+4. Refresh your open Google and YouTube tabs.
+
+- **Already installed?** Update the files in the same folder, click **Reload** on the extension card, then refresh your tabs.
+- Chrome may ask you to allow access to YouTube when upgrading from a version before 1.8.0.
+- Keep the folder where Chrome loaded it. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
 ## Extension options
 
-[![Extension options for Workspace editors, Drive, Gmail, Google Search, and Promotions.](docs/screenshots/extension-options.png)](docs/screenshots/extension-options.png)
+<p align="center">
+  <a href="docs/screenshots/extension-options.png"><img src="docs/screenshots/extension-options.png" alt="All 14 extension options, including Ask YouTube, grouped by app and feature" width="908"></a>
+</p>
 
 - Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
-- All 14 options start checked, including the new **YouTube → Ask YouTube** option. Uncheck an item to show it again on open tabs. Changes save automatically.
-
-## Supported controls
-
-- **Google Search** — AI Overviews, AI Mode controls, and matching Gemini panels and buttons on `www.google.com`, `www.google.com.au`, `www.google.co.uk`, and `www.google.ca`.
-- **Google Docs** — Gemini side panel, Ask Gemini, floating prompt bar, Refine, Gemini menu entries, and Listen to this tab.
-- **Google Sheets** — Gemini side panel, Ask Gemini, Upgrade, and Gemini menu items such as Fill column with Gemini.
-- **Google Slides** — Gemini side panel, Ask Gemini, AI menu items, Create a slide, and the image and video generation buttons.
-- **Google Drive** — Gemini side panel, Ask Gemini button and chip, Upgrade, and Gemini entries in the file context menu.
-- **Gmail** — Gemini side panel, Ask Gemini or Try Gemini, Upgrade, and Help me write in the compose toolbar.
-- **Google Calendar** — Upgrade in the calendar toolbar.
-- **YouTube** — Ask YouTube search button and AI question suggestions.
+- All 14 options start checked. Uncheck any item to show it again.
+- Changes save automatically and apply to open tabs.
 
 ## Live app screenshots
 
 <details>
-<summary>See five Chrome comparisons from the original 1.4.0 check</summary>
+<summary>Five Chrome comparisons from the original 1.4.0 check</summary>
 
-- **Search** — This capture shows the AI Overview toggle. Version 1.6.0 also targets the AI Mode tab visible here.
+- **Search** — The AI Overview disappears. Version 1.6.0 also targets the AI Mode tab visible here.
 
-  [![Google Search with an AI Overview on the left and regular results on the right.](docs/screenshots/search-comparison.png)](docs/screenshots/search-comparison.png)
+<p align="center">
+  <a href="docs/screenshots/search-comparison.png"><img src="docs/screenshots/search-comparison.png" alt="Google Search before and after hiding AI Overview" width="908"></a>
+</p>
 
-- **Docs** — The Gemini menu, Ask Gemini button, and Refine control disappeared.
+- **Docs** — The Gemini menu, Ask Gemini button and Refine control disappeared.
 
-  [![Google Docs menu, toolbar, and selection controls before and after hiding.](docs/screenshots/docs-comparison.png)](docs/screenshots/docs-comparison.png)
+<p align="center">
+  <a href="docs/screenshots/docs-comparison.png"><img src="docs/screenshots/docs-comparison.png" alt="Google Docs menu, toolbar and selection controls before and after hiding" width="908"></a>
+</p>
 
 - **Sheets** — The sheet filled the space left by the Gemini side panel.
 
-  [![Google Sheets with a Gemini side panel on the left and a full-width sheet on the right.](docs/screenshots/sheets-comparison.png)](docs/screenshots/sheets-comparison.png)
+<p align="center">
+  <a href="docs/screenshots/sheets-comparison.png"><img src="docs/screenshots/sheets-comparison.png" alt="Google Sheets with a Gemini side panel and a full-width sheet after hiding" width="862"></a>
+</p>
 
 - **Slides** — The image and video generation icons disappeared from the side rail.
 
-  [![Google Slides side rail with its generation icons visible on the left and hidden on the right.](docs/screenshots/slides-comparison.png)](docs/screenshots/slides-comparison.png)
+<p align="center">
+  <a href="docs/screenshots/slides-comparison.png"><img src="docs/screenshots/slides-comparison.png" alt="Google Slides side rail before and after hiding generation icons" width="486"></a>
+</p>
 
 - **Drive** — Ask Gemini disappeared from the toolbar and file context menu. The separate chip above the file list stayed visible.
 
-  [![Google Drive toolbar and file context menu with Ask Gemini visible on the left and hidden on the right.](docs/screenshots/drive-comparison.png)](docs/screenshots/drive-comparison.png)
+<p align="center">
+  <a href="docs/screenshots/drive-comparison.png"><img src="docs/screenshots/drive-comparison.png" alt="Google Drive toolbar and file context menu before and after hiding Ask Gemini" width="680"></a>
+</p>
 
-- The Docs floating prompt bar, Listen to this tab, and Gmail’s Help me write were unavailable in those views.
+- The Docs floating prompt bar, Listen to this tab, and Gmail's Help me write were unavailable in those views.
 - Google’s layout and available controls can vary by account and region.
 
 </details>
@@ -75,16 +122,6 @@
 
 - I got tired of Gemini buttons and prompts showing up in apps I use for work.
 - I keep this personal copy so I can choose what to hide and update the rules when Google changes its apps.
-
-## Install in Chrome
-
-1. Download the extension and unzip it. [Download ZIP](https://github.com/iamsg08/hide-google-ai/archive/refs/heads/main.zip)
-2. Open `chrome://extensions` in desktop Chrome and turn on **Developer mode**.
-3. Click **Load unpacked** and select the folder containing `manifest.json`.
-4. Refresh your open Google tabs.
-
-- **Already installed?** Update the files in the same folder, click **Reload** on the extension card, then refresh your Google tabs.
-- Keep the folder where Chrome loaded it. [Chrome’s unpacked extension guide](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked)
 
 ## Credits
 
