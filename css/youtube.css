@@ -1,6 +1,9 @@
-/* Ask YouTube action in the search bar. Hide its wrapper to reclaim the space. */
+/* Ask YouTube uses different wrappers in focused and idle search bars. */
 html:not(.hg-off-youtubeask) yt-searchbox .ytSearchboxComponentActionsButton:has(
   button[aria-label="Ask YouTube" i]
+),
+html:not(.hg-off-youtubeask) yt-searchbox .ytSearchboxComponentInputBox > div:has(
+  > button-view-model > button[aria-label="Ask YouTube" i]
 ),
 
 /* Hide the AI suggestion group, including its heading. */
