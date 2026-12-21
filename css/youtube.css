@@ -1,0 +1,18 @@
+/* Ask YouTube action in the search bar. Hide its wrapper to reclaim the space. */
+html:not(.hg-off-youtubeask) yt-searchbox .ytSearchboxComponentActionsButton:has(
+  button[aria-label="Ask YouTube" i]
+),
+
+/* Hide the AI suggestion group, including its heading. */
+html:not(.hg-off-youtubeask) yt-searchbox .ytSearchboxComponentSuggestionsContainer div:has(
+  > h2.ytSearchboxComponentSuggestionsHeader + [role="listbox"][aria-label="Ask YouTube" i]
+),
+
+/* Collapse the dropdown when it contains only AI suggestions. */
+html:not(.hg-off-youtubeask) yt-searchbox .ytSearchboxComponentSuggestionsContainer:has(
+  [role="listbox"][aria-label="Ask YouTube" i]
+):not(:has(
+  [role="listbox"]:not([aria-label="Ask YouTube" i]) [role="option"]
+)) {
+  display: none !important;
+}

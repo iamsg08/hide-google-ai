@@ -23,6 +23,9 @@
       ['overview', 'AI Overview', 'The AI answer block above results.'],
       ['aimode', 'AI Mode button, tab and shortcuts', 'Hides the homepage button, AI shortcuts under search and the results tab.']
     ]},
+    { title: 'YouTube', items: [
+      ['youtubeask', 'Ask YouTube', 'Hides the AI search button and question suggestions.']
+    ]},
     { title: 'Promotions', items: [
       ['upgrade', 'Upgrade button', 'The top-right Upgrade button in Gmail, Drive, Sheets and Calendar.']
     ]}

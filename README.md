@@ -1,6 +1,6 @@
 # Hide Google AI
 
-- Hide **Gemini** and **Upgrade** buttons in Google apps, plus **AI Mode** and **AI Overviews** on Google Search.
+- Hide **Gemini** and **Upgrade** buttons in Google apps, **AI Mode** and **AI Overviews** on Google Search, and **Ask YouTube** in YouTube search.
 
 ## Workspace buttons
 
@@ -19,12 +19,16 @@
 - Chrome manages the separate AI Mode button on its built-in New Tab page (`chrome://newtab`). [Chrome’s New Tab AI Mode guide](https://support.google.com/chrome/answer/17025061?hl=en)
 - The previews above use Chrome test pages built from inspected Google controls. [Live app screenshots](#live-app-screenshots)
 
+## YouTube
+
+- **Ask YouTube** hides the AI button in the search bar and the AI question suggestions in the dropdown. Ordinary search and search suggestions stay available.
+
 ## Extension options
 
-[![All 13 extension options, grouped by Workspace editors, Drive, Gmail, Google Search, and Promotions.](docs/screenshots/extension-options.png)](docs/screenshots/extension-options.png)
+[![Extension options for Workspace editors, Drive, Gmail, Google Search, and Promotions.](docs/screenshots/extension-options.png)](docs/screenshots/extension-options.png)
 
 - Open `chrome://extensions` → **Details** → **Extension options** for **Hide Google AI**.
-- All 13 options start checked. Uncheck an item to show it again on open tabs. Changes save automatically.
+- All 14 options start checked, including the new **YouTube → Ask YouTube** option. Uncheck an item to show it again on open tabs. Changes save automatically.
 
 ## Supported controls
 
@@ -35,6 +39,7 @@
 - **Google Drive** — Gemini side panel, Ask Gemini button and chip, Upgrade, and Gemini entries in the file context menu.
 - **Gmail** — Gemini side panel, Ask Gemini or Try Gemini, Upgrade, and Help me write in the compose toolbar.
 - **Google Calendar** — Upgrade in the calendar toolbar.
+- **YouTube** — Ask YouTube search button and AI question suggestions.
 
 ## Live app screenshots
 
